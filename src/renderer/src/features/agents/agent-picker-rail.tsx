@@ -27,8 +27,9 @@ import { Glyph } from '@renderer/features/shell/glyph'
 import { prefersReducedMotion } from '@renderer/stores/settings'
 import { usableBoundProvidersFor } from '@renderer/stores/agent-providers'
 
-export const ROLES_SLOT = '__roles__'
-export type RailSlot = AgentId | typeof ROLES_SLOT
+import { ROLES_SLOT, type RailSlot } from './agent-picker-slot'
+
+export { ROLES_SLOT, type RailSlot }
 
 interface RailTooltipData {
   key: string
